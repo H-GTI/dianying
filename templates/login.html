@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+
+    <title>登陆页面</title>
+
+    <!-- Custom fonts for this template-->
+    <link href="/static/vendor/fontawesome-free/css/all.min.css" rel="stylesheet" type="text/css">
+    <link href="https://fonts.googleapis.com/css?family=Nunito:200,200i,300,300i,400,400i,600,600i,700,700i,800,800i,900,900i"
+          rel="stylesheet">
+
+    <!-- Custom styles for this template-->
+    <link href="/static/css/sb-admin-2.min.css" rel="stylesheet">
+
+</head>
+
+<style>
+
+    .bg-gradient-primary {
+    {#background: url("/static/img/小狗.jpg");#} background: url("/static/img/熊猫背景.jpg");
+        background-position: center;
+        background-size: cover;
+    }
+
+    .bg-login-image {
+        background: url("/static/img/熊猫.jpg");
+        background-position: center;
+        background-size: cover;
+    }
+
+
+    body {
+        margin: 10px;
+        font-family: Nunito, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+        font-size: 1rem;
+        font-weight: 400;
+        line-height: 1.5;
+        color: #858796;
+        text-align: left;
+        background-color: #fff;
+    }
+
+    h1 {
+        text-align: center;
+        color: black;
+        margin-top: 15px;
+    }
+
+    /* 增强标签页高亮效果 */
+    .nav-tabs .nav-link {
+        color: #6c757d;
+        font-weight: 500;
+        transition: all 0.3s ease;
+    }
+
+    .nav-tabs .nav-link:hover {
+        color: #495057;
+        background-color: rgba(0, 0, 0, 0.05);
+    }
+
+    .nav-tabs .nav-link.active {
+        color: #007bff;
+        font-weight: 600;
+        background-color: white;
+        border-bottom: 3px solid #007bff;
+    }
+
+    /* 确保标签页内容区域有足够的边距 */
+    .tab-content {
+        margin-top: 20px;
+    }
+</style>
+
+
+<body class="bg-gradient-primary">
+
+
+<div class="container">
+
+    <!-- Outer Row -->
+    <div class="row justify-content-center">
+
+        <div class="col-xl-10 col-lg-12 col-md-9">
+            <h1>电影数据可视化分析系统设计与实现</h1>
+            <div class="card o-hidden border-0 shadow-lg my-5">
+
+                <div class="card-body p-0">
+                    <!-- Nested Row within Card Body -->
+
+                    <div class="row">
+
+                        <div class="col-lg-6 d-none d-md-block bg-login-image"></div>
+
+                        <div class="col-lg-6">
+                            <div class="p-5">
+                                <div class="text-center">
+                                    <h1 class="h4 text-gray-900 mb-4">登陆</h1>
+                                </div>
+
+                                <!-- Login Tabs -->
+                                <ul class="nav nav-tabs" id="loginTabs" role="tablist">
+                                    <li class="nav-item">
+                                        <a class="nav-link active" id="user-tab" data-toggle="tab" href="#user-login" role="tab" aria-controls="user-login" aria-selected="true">用户登录</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" id="admin-tab" data-toggle="tab" href="#admin-login" role="tab" aria-controls="admin-login" aria-selected="false">管理员登录</a>
+                                    </li>
+                                </ul>
+
+                                <!-- Tab Content -->
+                                <div class="tab-content" id="loginTabsContent">
+                                    <!-- User Login Form -->
+                                    <div class="tab-pane fade show active" id="user-login" role="tabpanel" aria-labelledby="user-tab">
+                                        <form class="user" method="post" action="/login">
+                                            <div class="form-group">
+                                                <input type="email" name="email" class="form-control form-control-user"
+                                                       id="exampleInputEmail" aria-describedby="emailHelp"
+                                                       placeholder="请输入邮箱">
+                                            </div>
+
+                                            <div class="form-group">
+                                                <input type="password" name="password" class="form-control form-control-user"
+                                                       id="exampleInputPassword" placeholder="请输入密码">
+                                            </div>
+
+                                            <div class="form-group">
+                                                <div class="custom-control custom-checkbox small">
+                                                    <input type="checkbox" class="custom-control-input" id="customCheck">
+                                                    <label class="custom-control-label" for="customCheck">记住我</label>
+                                                </div>
+                                            </div>
+
+                                            <button href="index.html" class="btn btn-primary btn-user btn-block">
+                                                登陆
+                                            </button>
+                                        </form>
+                                    </div>
+
+                                    <!-- Admin Login Form -->
+                                    <div class="tab-pane fade" id="admin-login" role="tabpanel" aria-labelledby="admin-tab">
+                                        <form class="user" method="post" action="/admin/login">
+                                            <div class="form-group">
+                                                <input type="email" name="email" class="form-control form-control-user"
+                                                       id="adminInputEmail" aria-describedby="emailHelp"
+                                                       placeholder="请输入管理员邮箱">
+                                            </div>
+
+                                            <div class="form-group">
+                                                <input type="password" name="password" class="form-control form-control-user"
+                                                       id="adminInputPassword" placeholder="请输入管理员密码">
+                                            </div>
+
+                                            <div class="form-group">
+                                                <div class="custom-control custom-checkbox small">
+                                                    <input type="checkbox" class="custom-control-input" id="adminCustomCheck">
+                                                    <label class="custom-control-label" for="adminCustomCheck">记住我</label>
+                                                </div>
+                                            </div>
+
+                                            <button href="index.html" class="btn btn-primary btn-user btn-block">
+                                                管理员登陆
+                                            </button>
+                                        </form>
+                                    </div>
+                                </div>
+
+                                <hr>
+                                <div class="text-center">
+                                    <a class="small" href="/register">跳转到注册页面</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- Bootstrap core JavaScript-->
+<script src="/static/vendor/jquery/jquery.min.js"></script>
+<script src="/static/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+<!-- Core plugin JavaScript-->
+<script src="/static/vendor/jquery-easing/jquery.easing.min.js"></script>
+
+<!-- Custom scripts for all pages-->
+<script src="/static/js/sb-admin-2.min.js"></script>
+
+</body>
+
+</html>
